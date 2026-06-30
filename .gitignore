@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+telemetry.db
+telemetry.db-wal
+telemetry.db-shm
+.vscode/
